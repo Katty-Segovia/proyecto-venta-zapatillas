@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katherine Segovia</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg" style="background-color: rgb(250, 209, 216);"   data-bs-theme="bg-danger">
+        <div class="container">
+            <a class="navbar-brand" href="">
+                <img src="img/logo2.png" alt="" class="rounded-circle border " height="150" >
+            </a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu-principal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu-principal">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <li class="nav-item">
+                            <a class="nav-link" style="color: rgb(109, 107, 107); font-weight: bold; font-size: 17px" href="#contenedorM">PRODUCTO</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" style="color: rgb(109, 107, 107); font-weight: bold; font-size: 17px" href="#tallas">GUIA DE TALLAS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" style="color: rgb(109, 107, 107);font-weight: bold; font-size: 17px;" href="#containerF">CONTACTO</a>
+                        </li>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container text-center">
+        <div class="row align-items-center">
+            <div class="col imagen">
+                <img src="img/Zblanca3.jpg" class="rounded mx-auto d-block border border-info border border-2" alt="...">
+            </div>
+            <div class="col">
+                <div class="d-flex"><h1>Wind Ladrillo</h1></div>
+                <div class="d-flex color"><h6>Color | Blanco</h6></div>
+                <div class="d-flex flex-row mb-3 gap-1 color-select">
+                    <img id="blanco" class="border border-light-subtle rounded-circle border border-2" src="img/Zblanca1.jpg" alt="">
+                    <img id="negro" class="border border-light-subtle rounded-circle border border-2" src="img/Znegra1_.jpg" alt="">
+                    <img id="rojo" class="border border-light-subtle rounded-circle border border-2" src="img/Zroja1.jpg" alt="">
+                </div>
+                <div class="row align-items-center" style="margin-top: 20px;">
+                    <div class="d-flex"><h6 class="size">Size | <span>22</span></h6></div>
+                </div>
+                <div class="row align-items-center tallas">
+                    <div class="d-flex flex-wrap gap-1" style="max-width: 200px;">
+                        <button class="border border-light-subtle btn btn-light btn-sm numero">22</button>
+                        <button class="border border-light-subtle btn btn-light btn-sm numero">22.5</button>
+                        <button class="border border-light-subtle btn btn-light btn-sm numero">23</button>
+                        <button class="border border-light-subtle btn btn-light btn-sm numero">23.5</button>
+                        <button class="border border-light-subtle btn btn-light btn-sm numero">24</button>
+                        <button class="border border-light-subtle btn btn-light btn-sm numero">24.5</button>
+                        <button class="border border-light-subtle btn btn-light btn-sm numero">25</button>
+                        <button class="border border-light-subtle btn btn-light btn-sm numero">25.5</button>
+                        <button class="border border-light-subtle btn btn-light btn-sm numero">26</button>
+                        <button class="border border-light-subtle btn btn-light btn-sm numero">26.5</button>
+                        <button class="border border-light-subtle btn btn-light btn-sm numero">27</button>
+                        <button class="border border-light-subtle btn btn-light btn-sm numero">27.5</button>
+                        <button class="border border-light-subtle btn btn-light btn-sm numero">28</button>
+                        <button class="border border-light-subtle btn btn-light btn-sm numero">28.5</button>
+                        <button class="border border-light-subtle btn btn-light btn-sm numero">29</button>
+                        <button class="border border-light-subtle btn btn-light btn-sm numero">29.5</button>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center gap-2 cantidad" style="margin-top: 20px;">
+                    <button class="border border-light-subtle btn btn-light btn-sm" id="menos">-</i></button>
+                    <span>0</span>
+                    <button class="border border-light-subtle btn btn-light btn-sm" id="mas">+</button>
+                </div>
+                <div class="container-sm">
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="inlineRadioOptions" id="tienda" value="option1" checked>
+                        <label class="form-check-label" for="inlineRadio1">Retiro en tienda</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="inlineRadioOptions" id="domicilio" value="option2">
+                        <label class="form-check-label" for="inlineRadio2">Despacho domicilio</label>
+                    </div>
+                </div>
+                <div class="d-flex agregar" style="margin-top: 20px;">
+                    <button class="btn btn-outline-success carrito"  data-bs-toggle="modal" data-bs-target="#exampleModal">Agregar al carrito  $<span>0</span></button>
+                    <!-- Modal -->
+                    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <div class="oculto tienda">
+                                        <table class="table">
+                                            <thead>
+                                                <tr>
+                                                    <th scope="col">#</th>
+                                                    <th scope="col">Detalle</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                              <tr>
+                                                <th scope="row">Color</th>
+                                                <td class="color"></td>
+                                              </tr>
+                                              <tr>
+                                                <th scope="row">Talla</th>
+                                                <td class="talla"></td>
+                                              </tr>
+                                              <tr>
+                                                <th scope="row">Precio</th>
+                                                <td class="precio"></td>
+                                              </tr>
+                                              <tr>
+                                                <th scope="row">Valor entrega</th>
+                                                <td class="entrega-valor"></td>
+                                              </tr>
+                                              <tr>
+                                                <th scope="row">Datos entrega</th>
+                                                <td class="entrega-datos"></td>
+                                              </tr>
+                                              <tr>
+                                                <th scope="row">Total a pagar</th>
+                                                <td class="total"></td>
+                                              </tr>
+                                            </tbody>
+                                          </table>
+                                    </div>
+                                    <div class="oculto domicilio">
+                                        <form class="needs-validation" novalidate>
+                                            <div class="mb-3">
+                                              <label for="exampleInputCiudad1" class="form-label">Ciudad</label>
+                                              <input type="text" class="form-control" id="exampleInputCiudad1" aria-describedby="emailHelp" placeholder="Valdivia">
+                                            </div>
+                                            <div class="mb-3">
+                                                <label for="exampleInputValor1" class="form-label">Valor</label>
+                                                <input type="text" class="form-control" id="exampleInputValor1" aria-describedby="emailHelp" placeholder="4000">
+                                              </div>
+                                            <div class="mb-3">
+                                                <label for="exampleInputDireccion1" class="form-label">Dirección</label>
+                                                <input type="text" class="form-control" id="exampleInputDireccion1" required>
+                                                <div class="valid-feedback">
+                                                    Looks good!
+                                                </div>
+                                            </div>
+                                            <div class="mb-3">
+                                                <label for="exampleInpuNum1" class="form-label">Numero Telefono</label>
+                                                <input type="text" class="form-control" id="exampleInpuNum1">
+                                            </div>
+                                          </form>
+                                    </div>
+                                </div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Volver</button>
+                                    <button type="button" class="btn btn-secondary continuar">Continuar</button>
+                                    <button type="button" class="btn btn-primary comprar" data-bs-dismiss="modal">Comprar</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="d-flex flex-wrap align-items-center" style="margin-top: 20px;">
+                    <h5>Descripcion</h5>
+                    <p class="text-start">Botín pensado para los más pequeños de la casa. Imita el look de una zapatilla pero con es lo suficientemente alta para proteger mucho más del frío, como si fuera una bota. Su forro de borreguito la hace muy suave y calentita. Fácil de poner gracias a su velcro y elásticos en el empeine.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <hr style="margin: 20px;">
+    <div id="tallas">
+        <h1
+            style="font-weight: bold; font-size: 28px; text-transform: uppercase; text-align: center; color: rgb(128, 126, 126);">
+            Guia de tallas</h1>
+    </div>
+    <div class="container" style="width: 50%;">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>EU</th>
+                    <th>US</th>
+                    <th>CM</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td data-label="EU">36</td>
+                    <td data-label="US">4</td>
+                    <td data-label="CM">22 CM</td>
+                </tr>
+                <tr>
+                    <td data-label="EU">36 2/3</td>
+                    <td data-label="US">4.5</td>
+                    <td data-label="CM">22.5 cm</td>
+                </tr>
+                <tr>
+                    <td data-label="EU">37 1/3</td>
+                    <td data-label="US">5</td>
+                    <td data-label="CM">23 cm</td>
+                </tr>
+                <tr>
+                    <td data-label="EU">38</td>
+                    <td data-label="US">5.5</td>
+                    <td data-label="CM">23.5</td>
+                </tr>
+                <tr>
+                    <td data-label="EU">38 2/3</td>
+                    <td data-label="US">6</td>
+                    <td data-label="CM">24 cm</td>
+                </tr>
+                <tr>
+                    <td data-label="EU">39 1/3</td>
+                    <td data-label="US">6.5</td>
+                    <td data-label="CM">24.5 cm</td>
+                </tr>
+                <tr>
+                    <td data-label="EU">40</td>
+                    <td data-label="US">7</td>
+                    <td data-label="CM">25 cm</td>
+                </tr>
+                <tr>
+                    <td data-label="EU">40 2/3</td>
+                    <td data-label="US">7.5</td>
+                    <td data-label="CM">25.5</td>
+                </tr>
+                <tr>
+                    <td data-label="EU">41 1/3</td>
+                    <td data-label="US">8</td>
+                    <td data-label="CM">26 cm</td>
+                </tr>
+                <tr>
+                    <td data-label="EU">42</td>
+                    <td data-label="US">8.5</td>
+                    <td data-label="CM">26.5 cm</td>
+                </tr>
+                <tr>
+                    <td data-label="EU">42 2/3</td>
+                    <td data-label="US">9</td>
+                    <td data-label="CM">27 cm</td>
+                </tr>
+                <tr>
+                    <td data-label="EU">43 1/3</td>
+                    <td data-label="US">9.5</td>
+                    <td data-label="CM">27.5 cm</td>
+                </tr>
+                <tr>
+                    <td data-label="EU">44</td>
+                    <td data-label="US">10</td>
+                    <td data-label="CM">28 cm</td>
+                </tr>
+                <tr>
+                    <td data-label="EU">44 2/3</td>
+                    <td data-label="US">10.5</td>
+                    <td data-label="CM">28.5 cm</td>
+                </tr>
+                <tr>
+                    <td data-label="EU">45 1/3</td>
+                    <td data-label="US">11</td>
+                    <td data-label="CM">29 cm</td>
+                </tr>
+                <tr>
+                    <td data-label="EU">46</td>
+                    <td data-label="US">11.5</td>
+                    <td data-label="CM">29.5 cm</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <br><br>
+    <footer id="containerF">
+        <div class="row p-5 bg- text-dark" style="background-color:rgb(250, 209, 216);">
+            <div class="col-lg-3"></div>
+            <div class="col-lg-3">
+                <p class="h5 mb-3" style="font-weight: bold; font-size: 19px; text-transform: uppercase;">Dirección</p>
+                <p class="text-dark">
+                    <i class="bi bi-house-fill"> Avenida Simpson 532, El Bosque.</i><br>
+                    <i class="bi bi-telephone-inbound-fill"> 63-2245736</i>
+                </p>
+            </div>
+            <div class="col-lg-3">
+                <p class="h5 mb-3" style="font-weight: bold; font-size: 19px; text-transform: uppercase;">Contacto</p>
+                <p>Cualquier duda puedes escribirnos a nuestro correo: <br><i class="bi bi-envelope-at-fill"
+                        style="font-weight: bolder;"> zapatera@gmail.com</i></p>
+                <p class="h5 mb-3" style="font-weight: bold; font-size: 15px;">Siguenos en nuestras redes sociales o
+                    escribenos directamente a nuestro whatsApp</p>
+                <div class="mb-2">
+                    <a href="https://www.Instagram.com/">
+                        <img src="img/instagram.png" alt="Instagram" style="width: 30px;">
+                    </a>
+                    <a href="https://www.Facebook.com/">
+                        <img src="img/facebook.png" alt="facebook" style="width: 30px;">
+                    </a>
+                    <a href="https://www.whatsApp.com/">
+                        <img src="img/whatsApp.png" alt="whatsApp" style="width: 30px;">
+                    </a>
+                </div>
+            </div>
+    </footer>
+    <script src="js/index.js"></script>
+</body>
+
+</html>
